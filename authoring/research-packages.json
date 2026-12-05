@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "paper_url": "https://arxiv.org/abs/2609.12210",
+      "releases": [
+        {
+          "archive": "research-packages/escalation/2026-12-05/research.zip",
+          "lean_files": 52,
+          "paper_pdf": "research-packages/escalation/2026-12-05/paper.pdf",
+          "sha256": "0f20973c1318428778c3ad1422c3748195993a4c565bcca6b8da295806c4790d",
+          "source_files": 71,
+          "version": "2026-12-05"
+        }
+      ],
+      "slug": "escalation",
+      "title": "Informational Effects in Conflict Escalation"
+    }
+  ]
+}

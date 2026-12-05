@@ -1,5 +1,17 @@
+# Only these public repository roots belong in Git. Local working notes,
+# instructions, backups and migration manifests remain outside version control.
+/*
+!/.github/
+!/authoring/
+!/site/
+!/README.md
+!/.gitignore
+
 .DS_Store
 __pycache__/
-*.aux
-*.log
-*.out
+*.py[cod]
+.lake/
+/authoring/cv/*.aux
+/authoring/cv/*.log
+/authoring/cv/*.out
+/authoring/cv/*.synctex.gz

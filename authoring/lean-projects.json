@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "paper_url": "https://arxiv.org/abs/2609.12210",
+      "releases": [
+        {
+          "archive": "lean/escalation/2026-12-05/source.zip",
+          "browse": "lean/escalation/2026-12-05/index.html",
+          "lean_files": 52,
+          "release_url": "https://github.com/ConstantineSorokin/conflict-escalation/releases/tag/v2026-12-05",
+          "sha256": "4f9d4a2ca9293058e1963efa2ef64aa944e6e414a03e2deb038ceecdd456fd95",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "uses_mathlib": true,
+          "version": "2026-12-05"
+        }
+      ],
+      "repository_url": "https://github.com/ConstantineSorokin/conflict-escalation",
+      "slug": "escalation",
+      "title": "Informational Effects in Conflict Escalation"
+    }
+  ]
+}

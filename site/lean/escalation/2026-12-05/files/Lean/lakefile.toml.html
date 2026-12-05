@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lean/lakefile.toml · Lean sources</title>
+<link rel="stylesheet" href="../../../../../assets/style.css"><link rel="icon" href="../../../../../assets/favicon.svg" type="image/svg+xml">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header-inner"><a class="brand" href="../../../../../index.html">Constantine Sorokin</a>
+<nav aria-label="Source navigation"><a href="../../../../../lean.html">Lean sources</a></nav></div></header>
+<main id="main"><div class="wrap lean-source-browser"><div class="page-heading"><p class="eyebrow">Informational Effects in Conflict Escalation</p><h1>Lean/lakefile.toml</h1><p class="meta">Release 2026-12-05</p><div class="paper-links"><a href="../../index.html">Release index</a><a href="../../raw/Lean/lakefile.toml" download>Raw file</a></div></div><pre class="lean-source" tabindex="0"><code>name = &quot;escalation&quot;
+version = &quot;0.1.0&quot;
+keywords = [&quot;math&quot;]
+defaultTargets = [&quot;Escalation&quot;]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = &quot;mathlib&quot;
+scope = &quot;leanprover-community&quot;
+rev = &quot;v4.33.1&quot;
+
+[[lean_lib]]
+name = &quot;Escalation&quot;
+</code></pre></div></main>
+<footer><div class="wrap footer-inner"><a href="../../../../../lean.html">All Lean projects</a></div></footer>
+</body></html>

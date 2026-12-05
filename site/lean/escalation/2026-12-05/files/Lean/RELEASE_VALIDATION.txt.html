@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lean/RELEASE_VALIDATION.txt · Lean sources</title>
+<link rel="stylesheet" href="../../../../../assets/style.css"><link rel="icon" href="../../../../../assets/favicon.svg" type="image/svg+xml">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header-inner"><a class="brand" href="../../../../../index.html">Constantine Sorokin</a>
+<nav aria-label="Source navigation"><a href="../../../../../lean.html">Lean sources</a></nav></div></header>
+<main id="main"><div class="wrap lean-source-browser"><div class="page-heading"><p class="eyebrow">Informational Effects in Conflict Escalation</p><h1>Lean/RELEASE_VALIDATION.txt</h1><p class="meta">Release 2026-12-05</p><div class="paper-links"><a href="../../index.html">Release index</a><a href="../../raw/Lean/RELEASE_VALIDATION.txt" download>Raw file</a></div></div><pre class="lean-source" tabindex="0"><code>Release validation — 5 December 2026
+
+The project builds with the pinned Lean/Mathlib v4.33.1 toolchain.
+Observed: lake build completed successfully (3186 jobs).
+#print axioms: all 29 certified endpoints plus assumptions_nonempty depend only
+on propext, Classical.choice, and Quot.sound.
+
+This release changed documentation/comments only in the Lean source. Exact
+comparison after removing nested comments confirmed no executable-code changes
+in the seven edited Lean files. The accompanying manuscript changes qualify
+unnumbered prose and correct a payoff-description sentence; formal theorem
+statements were not changed. This is a compilation/axiom and release check,
+not a new independent audit of paper-to-Lean semantics.
+
+All 52 project Lean files are included with the pinned manifest and licenses.
+Dependency source and build caches are excluded and must be obtained through
+Lake on a fresh installation. See ../README.txt for reproduction instructions.
+</code></pre></div></main>
+<footer><div class="wrap footer-inner"><a href="../../../../../lean.html">All Lean projects</a></div></footer>
+</body></html>
