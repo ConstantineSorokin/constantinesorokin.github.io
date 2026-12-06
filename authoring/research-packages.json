@@ -10,6 +10,15 @@
           "sha256": "0f20973c1318428778c3ad1422c3748195993a4c565bcca6b8da295806c4790d",
           "source_files": 71,
           "version": "2026-12-05"
+        },
+        {
+          "archive": "research-packages/escalation/2026-12-06/research.zip",
+          "lean_files": 52,
+          "paper_pdf": "research-packages/escalation/2026-12-06/paper.pdf",
+          "release_url": "https://github.com/ConstantineSorokin/conflict-escalation/releases/tag/v2026-12-06",
+          "sha256": "305268dd7dd9ee7ad5a842be8b1e1dccc56400f2c2d74868d5bcf9a7c21bb11d",
+          "source_files": 71,
+          "version": "2026-12-06"
         }
       ],
       "slug": "escalation",

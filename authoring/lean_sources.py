@@ -1,4 +1,4 @@
-"""Render the website's catalog of versioned Lean source downloads."""
+"""Render independently versioned research packages and Lean source downloads."""
 from datetime import date
 from html import escape
 from urllib.parse import urlsplit
@@ -54,7 +54,12 @@ def render(page, catalog, research_catalog=None):
         description = escape(project.get('description', 'Lean proofs and supporting definitions accompanying the paper.'))
         research_project = research_projects.get(project['slug'], {})
         research_releases = {r['version']: r for r in research_project.get('releases', [])}
-        research_release = research_releases.get(latest['version'])
+        research_release = max(research_releases.values(), key=lambda r: r['version'], default=None)
+        heading = 'Lean source release'
+        heading_version = version
+        if research_release:
+            heading = 'Research package'
+            heading_version = escape(release_label(research_release['version']))
         research_action = ''
         pdf_link = ''
         research_note = ''
@@ -62,29 +67,42 @@ def render(page, catalog, research_catalog=None):
         repository_links = ''
         if project.get('repository_url'):
             repository_links += f' · <a href="{public_url(project["repository_url"])}">GitHub source</a>'
-        if latest.get('release_url'):
-            repository_links += f' · <a href="{public_url(latest["release_url"])}">GitHub release</a>'
+        release_url = research_release.get('release_url') if research_release else latest.get('release_url')
+        if not release_url and (not research_release or research_release['version'] == latest['version']):
+            release_url = latest.get('release_url')
+        if release_url:
+            repository_links += f' · <a href="{public_url(release_url)}">GitHub release</a>'
         if research_release:
             research_action = f'<a class="action primary" href="{local_url(research_release["archive"])}" download>Complete research package (ZIP)</a>'
             pdf_link = f'<a href="{local_url(research_release["paper_pdf"])}">Paper and appendix (PDF)</a> · '
             research_note = '<p>The complete package contains the paper and appendix, manuscript sources, Lean proofs, numerical scripts and figures.</p>'
             research_checksum = f'<p class="small">Research package SHA-256: <code class="checksum">{escape(research_release["sha256"])}</code></p>'
         history = ''
-        if len(releases) > 1:
-            rows = ''
-            for r in releases[1:]:
-                full = research_releases.get(r['version'])
-                extra = f' · <a href="{local_url(full["archive"])}">Complete research package</a>' if full else ''
-                if r.get('release_url'):
-                    extra += f' · <a href="{public_url(r["release_url"])}">GitHub release</a>'
-                rows += (f'<li>{escape(release_label(r["version"]))}: '
-                         f'<a href="{local_url(r["archive"])}">Lean ZIP</a> · '
-                         f'<a href="{local_url(r["browse"])}">Browse sources</a>{extra}</li>')
+        lean_releases = {r['version']: r for r in releases}
+        versions = sorted(set(lean_releases) | set(research_releases), reverse=True)
+        rows = ''
+        for release_version in versions:
+            lean = lean_releases.get(release_version)
+            full = research_releases.get(release_version)
+            # Retain any date with an artifact not already featured above.
+            if (not lean or lean is latest) and (not full or full is research_release):
+                continue
+            links = []
+            if lean:
+                links += [f'<a href="{local_url(lean["archive"])}">Lean ZIP</a>',
+                          f'<a href="{local_url(lean["browse"])}">Browse sources</a>']
+            if full:
+                links.append(f'<a href="{local_url(full["archive"])}">Complete research package</a>')
+            release_url = (full or {}).get('release_url') or (lean or {}).get('release_url')
+            if release_url:
+                links.append(f'<a href="{public_url(release_url)}">GitHub release</a>')
+            rows += f'<li>{escape(release_label(release_version))}: {" · ".join(links)}</li>'
+        if rows:
             history = f'<details><summary>Earlier releases</summary><ul>{rows}</ul></details>'
         cards.append(f'''<article class="section narrow" id="{slug}">
-<p class="eyebrow">Source release · {version}</p>
+<p class="eyebrow">{heading} · {heading_version}</p>
 <h2>{title}</h2><p>{description}</p>{research_note}
-<p class="meta">{source_count} Lean source files · <code>{toolchain}</code></p>
+<p class="meta">Lean snapshot · {version} · {source_count} Lean source files · <code>{toolchain}</code></p>
 <div class="actions">{research_action}<a class="action" href="{archive}" download>Lean project (ZIP)</a><a class="action" href="{browse}">Browse Lean sources</a></div>
 <p class="release-paper-links">{pdf_link}<a href="{paper_url}">Paper on arXiv</a>{repository_links}</p>
 <details class="release-details"><summary>Build instructions and verification scope</summary>

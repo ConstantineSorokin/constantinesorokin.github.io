@@ -76,6 +76,8 @@ adding either kind of release.
 
 Release directories are immutable. Identical exports are idempotent; changed
 content requires a new release identifier. Preserve earlier entries and URLs.
+A paper-only update can use a new research release while retaining the existing
+Lean snapshot; the Sources page labels the two dates separately.
 Exporting records source identity and supplied validation; it is not a new
 Lean build or proof audit.
 

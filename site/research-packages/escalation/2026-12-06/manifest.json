@@ -1,0 +1,412 @@
+{
+  "archive": {
+    "bytes": 1703209,
+    "path": "research.zip",
+    "sha256": "305268dd7dd9ee7ad5a842be8b1e1dccc56400f2c2d74868d5bcf9a7c21bb11d"
+  },
+  "archive_root": "escalation-research-2026-12-06",
+  "directories": [],
+  "files": [
+    {
+      "bytes": 8584,
+      "path": "escalation-research-2026-12-06/CHECKSUMS.txt",
+      "sha256": "4cf81ca0aabcdf4aa76738a2ac316c3603bf0b7987ca53a1bf3d29599cb3c2bc"
+    },
+    {
+      "bytes": 1723,
+      "path": "escalation-research-2026-12-06/README.txt",
+      "sha256": "07aa712161cd02a2aea47c74012384ca39b52a18fa4f0fd4df6aa520df743a53"
+    },
+    {
+      "bytes": 1699,
+      "path": "escalation-research-2026-12-06/RELEASE-VALIDATION.json",
+      "sha256": "9433d03f9e3831ec3ccc1032fab53789ba5faa9c9ebb8f0bea44aaf8986f235e"
+    },
+    {
+      "bytes": 813024,
+      "path": "escalation-research-2026-12-06/paper.pdf",
+      "sha256": "0b4cc46349249f48e02ed8745966eeeab38daa976f22fbc60b75e64532a6483b"
+    },
+    {
+      "bytes": 2213,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation.lean",
+      "sha256": "8b1725ef94535d28e13a42030c86ac6869d2331dbedc97bf08e3d3d625cd111d"
+    },
+    {
+      "bytes": 796,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Basic.lean",
+      "sha256": "8811c1c648ddb3ef4c8457793117343cafaf4255dccf58da97ceec1cdc4cf380"
+    },
+    {
+      "bytes": 546,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs.lean",
+      "sha256": "a82be0a3ba0f0048ad660044e940b4cf18b042a2eedb7fd7cf42b41932acf1a5"
+    },
+    {
+      "bytes": 15834,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/AsymmetricEquilibrium.lean",
+      "sha256": "a46ffaaf38755b63ef010d440001c060e7dd43acbecda7426db53cb5092c347e"
+    },
+    {
+      "bytes": 10781,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/Environment.lean",
+      "sha256": "1d961b7e6ef00e7bf2be334400aeeab8a3aa2933f175082c0de5b4eb5ecaccf6"
+    },
+    {
+      "bytes": 6881,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/Examples.lean",
+      "sha256": "02d1558b43923037c08d5cdde4b17985335195c283eb2739f32749c9e6b584a1"
+    },
+    {
+      "bytes": 4724,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/GlobalPeace.lean",
+      "sha256": "53ff0883177e4ebfdf4ec5a42d0d474cb748e4957bcce1b92589fece3a2f6312"
+    },
+    {
+      "bytes": 5760,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/LocalOnesided.lean",
+      "sha256": "876394873ad32e6fe875b9610314c114bee34573109f4c1a33284608b209c726"
+    },
+    {
+      "bytes": 2504,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/StochasticComparison.lean",
+      "sha256": "a9640168ae2694c1381b2ad7eaa28211510601cb8c8b86a1074bceaa115aef25"
+    },
+    {
+      "bytes": 9706,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Defs/SymmetricEquilibrium.lean",
+      "sha256": "4d39b796b4016ea9512cedd6fd7bf2a1c3b86e097ac9b24e2a560ece42c5e5b4"
+    },
+    {
+      "bytes": 4739,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/ExtendedExpectation.lean",
+      "sha256": "7a5b090f11c96bd45ffc50e578d8bb89acf5fe622b53aafc0975e2e0ac97a3c7"
+    },
+    {
+      "bytes": 2226,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon.lean",
+      "sha256": "f6b4b2941508e88e0295489ec4cc07c6da21bbecfe7b13c2cf4ee21a7c059f22"
+    },
+    {
+      "bytes": 4125,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/AbsolutelyContinuous.lean",
+      "sha256": "9014192ab97e58c4350d4e79caca6f57ae8968951e9b1ce24af00bfa5ddb38bb"
+    },
+    {
+      "bytes": 27306,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Equilibrium/Problem.lean",
+      "sha256": "ea1ed94ed60305efebd4644abb41f94172475b4d651ee58d12d462d2f130c562"
+    },
+    {
+      "bytes": 16090,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Basic.lean",
+      "sha256": "a271012309de3418cac14497ff43d5621de6e946e1f0b4cc8cbcbdd11e2531b7"
+    },
+    {
+      "bytes": 4869,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Bayesian/Game.lean",
+      "sha256": "470a7edeb5d8edb6848e79fad0f25a355bddd336b1c76c55bac7484766b9296e"
+    },
+    {
+      "bytes": 11520,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Bayesian/Measurable/Beliefs.lean",
+      "sha256": "ea6d83ff96c01010d7d7131234903639d954993376640b849b7ebac2d0774436"
+    },
+    {
+      "bytes": 5873,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Bayesian/Measurable/Game.lean",
+      "sha256": "ce326f0f5ce0ffd45fb0ccdc8cc3d54000dc5e51d8c760f5dfdb533e785d247a"
+    },
+    {
+      "bytes": 13890,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Bayesian/Measurable/Interim.lean",
+      "sha256": "49a7855eb790753edfb4d6827b14417de9cdb1582630b9c4138cb522e5bb453b"
+    },
+    {
+      "bytes": 5093,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/GameTheory/Strategic/Bayesian/Measurable/PureBNE.lean",
+      "sha256": "077884813d149bb59b17786ac05aeb5efc076445312e6c252edd89be7a15f63d"
+    },
+    {
+      "bytes": 40105,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/OrderStatistics.lean",
+      "sha256": "4a83ee40b462de93acc9fcd592138fd696c02ff6d9eb01240429b08c4166bb16"
+    },
+    {
+      "bytes": 5668,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/SingleParameter/Basic.lean",
+      "sha256": "d00afedddd9aec9b7bcd90f3af0866dcfec214a35c78a7171f391c3bf967589f"
+    },
+    {
+      "bytes": 8181,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/SingleParameter/EnvelopeIC.lean",
+      "sha256": "3861443d1cf9034007c4c601395dc1a68165d345cb4e5e24860b7202979dacd2"
+    },
+    {
+      "bytes": 6259,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/SingleParameter/IC.lean",
+      "sha256": "9e20d9b0fd3949a46a43eacc9bc3ef79fe7cc0324bfdb1e857aefdbc4fdfc2af"
+    },
+    {
+      "bytes": 5717,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/SingleParameter/Payment.lean",
+      "sha256": "ce88c4598df37461ab23d9b8ca250f6b6a1a2bd78fa8ee6584d00a5c91975837"
+    },
+    {
+      "bytes": 9125,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/StochasticOrder.lean",
+      "sha256": "cba63ede54f1211805e69c874649eedbd84d4b46b20f4a553fa060cb1210e66a"
+    },
+    {
+      "bytes": 2544,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/Basic.lean",
+      "sha256": "ef98b014d66a9523b201c0acbeeeb6a87d9cd3331cb2d7ffb02e2ab0a4c32d75"
+    },
+    {
+      "bytes": 4162,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/Demand.lean",
+      "sha256": "547f9f8a30a642b32a16b0c80937ec0b8c4cff939432624e02d2ad85344597e3"
+    },
+    {
+      "bytes": 5145,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/Density.lean",
+      "sha256": "b85e5d47f9716286fde7a959016afcb790a380de2af8a0bbfb898f6ea10d6e7c"
+    },
+    {
+      "bytes": 25593,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/ExpectedPayment.lean",
+      "sha256": "e09a4a84ba0e5ab609868b1261705a223295be366773d8be84ae9b0e727a5ba1"
+    },
+    {
+      "bytes": 4640,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/SingleParameter.lean",
+      "sha256": "88086d63a36cb82ad2e224ac25461e6c9ccc915bcc839c5767b149826bf0b3f1"
+    },
+    {
+      "bytes": 14671,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/TailIntegral.lean",
+      "sha256": "546c5fc52408ddb5f718748821f6204e4672245d203a59d05fcc172f52713c18"
+    },
+    {
+      "bytes": 3165,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/MathEcon/ValueDistribution/VirtualValue.lean",
+      "sha256": "29dbc28c97e4375f49c232d5af102e2abc28fd044968c2a23b399f0c2e8665f1"
+    },
+    {
+      "bytes": 84333,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/PaperInterface.lean",
+      "sha256": "90f2f20dbc6b77c17e1063369dff60cfc03da2d66e04b3d4bd01d6a74be54c62"
+    },
+    {
+      "bytes": 8961,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/ProofInterface.lean",
+      "sha256": "b70184284f12d1e45b42e0a3d8c5e3ec0b697ab9c2b5b55e5e8dcaf601f36f8a"
+    },
+    {
+      "bytes": 307294,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/AsymLimitMatching.lean",
+      "sha256": "4eb39b2e9f5349d7325f0c174aea2263d8a88c53ce2cacfbe58e3531d0a8d8a4"
+    },
+    {
+      "bytes": 51681,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/AsymPeaceFormula.lean",
+      "sha256": "47589f87dc65af9a312599a3d4fc2a68e4331b208ce7c42894125f810c42e21a"
+    },
+    {
+      "bytes": 223906,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/AsymPerturbedUniqueness.lean",
+      "sha256": "5ee23f8fc0eaf2e8dde92eecd4723a9aabd12342e055c99d268da5b93787f548"
+    },
+    {
+      "bytes": 92065,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/AsymWelfare.lean",
+      "sha256": "ce6e8bdbfdabce471e40548d516fe897c14e556d5bada27dd8feee5b1dfa0c7d"
+    },
+    {
+      "bytes": 152650,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/GlobalPeace.lean",
+      "sha256": "6d4e1ceb2de58116afd9a43f6f9941daa826f2dfac8f8600feb3bd5f85bb12c3"
+    },
+    {
+      "bytes": 198751,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/HarmonicBound.lean",
+      "sha256": "3374483291fe7403551243462ca981c9bebaa80fb21998eac9dcf06e8d634fa6"
+    },
+    {
+      "bytes": 696144,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/LocalOnesided.lean",
+      "sha256": "e926f6b7f6c4df2457a074af6b9fac6b333637d5e4199759b457bc6e5b7ea11c"
+    },
+    {
+      "bytes": 818,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/NonVacuity.lean",
+      "sha256": "03ec02b54ef89bc327473ba99f71555b1994683c1ecd7071d8c03610cbbabf19"
+    },
+    {
+      "bytes": 180200,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/OnesidedReversal.lean",
+      "sha256": "dbc87a26ae569443cd4acaec64dee858903ed6a7a8baf8b87b13c65b05190303"
+    },
+    {
+      "bytes": 98509,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/PaperBridges.lean",
+      "sha256": "92fc10e665c9050ff57bf55921732ec76925e61022213722b649e2b1b467cde1"
+    },
+    {
+      "bytes": 146512,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/PerturbedUniqueness.lean",
+      "sha256": "4308b182f0728acc54eb785f450b81a27c516dba832897383e757b78c18269aa"
+    },
+    {
+      "bytes": 100907,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/QuantileFoundation.lean",
+      "sha256": "eb0a4f865327273b86db347b684738f16af52ebda19c7f2a0dde509efdc4ad21"
+    },
+    {
+      "bytes": 26348,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/Stakes.lean",
+      "sha256": "c10ed1b526a9a71460df02eeb5a3aa2518e04dd51faf6d19a2b7b33b2da8e893"
+    },
+    {
+      "bytes": 72314,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/SufficientConditions.lean",
+      "sha256": "a9f2a23aedae5bdb33624886fd9edc1878910bba4fc5069a01c1157ae48aefcf"
+    },
+    {
+      "bytes": 91874,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/SymmetricEquilibrium.lean",
+      "sha256": "1811635ec41808bd8c2e43fba636ec0ce49a48c5265e0ad8928218d4b2a8b758"
+    },
+    {
+      "bytes": 88001,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/SymmetricPeace.lean",
+      "sha256": "50626f0440ed4f9b73c947c0b7a29ec41fe0a75f7b251030f654bc5189f020b4"
+    },
+    {
+      "bytes": 67010,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/Escalation/Proofs/SymmetricWelfare.lean",
+      "sha256": "5d56d6a4121e55bb68688e93475c1e01684d107f132b3bb4c5a6cb2931f46891"
+    },
+    {
+      "bytes": 11357,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 2848,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/NOTICE.md",
+      "sha256": "291f1303470aa6090bc83bc39431447252517a377619604ee8b6959d48578544"
+    },
+    {
+      "bytes": 963,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/RELEASE_VALIDATION.txt",
+      "sha256": "63df91d2fdb9b455fc50836a0db7cf8e9f44540010e01647ada021d87099a4a6"
+    },
+    {
+      "bytes": 31684,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/VALIDATION_REPORT.md",
+      "sha256": "ea2eeaac7335ea2a205bb4da28f71bdfdae437a6e80e107bc41c737e4cbf799c"
+    },
+    {
+      "bytes": 3144,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/lake-manifest.json",
+      "sha256": "6ecb663ee4d9c147fac4daeb8e13786bc89eca6f172d5cbde491cfbb12519a75"
+    },
+    {
+      "bytes": 329,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/lakefile.toml",
+      "sha256": "e28ff13391d8f30e78d295fee2777e92552926f4a7be70e04865e006e3daa1e5"
+    },
+    {
+      "bytes": 25,
+      "path": "escalation-research-2026-12-06/source/anc/Lean/lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "bytes": 2278,
+      "path": "escalation-research-2026-12-06/source/anc/README.txt",
+      "sha256": "b1f0f367fed5f3dfa1ff1e9f54eaaba3e53b0ee92bb30819aaf96c1918114620"
+    },
+    {
+      "bytes": 46,
+      "path": "escalation-research-2026-12-06/source/anc/requirements.txt",
+      "sha256": "41cbec1e0d48a6dd52b5c7bf05e4aa13d506d5b5562ebecb099e859e70110d1d"
+    },
+    {
+      "bytes": 12426,
+      "path": "escalation-research-2026-12-06/source/anc/scripts/reproduce_figure1.py",
+      "sha256": "b877cd8aa2cbdb09f359019a9ca798213b7db5eabe57713734eb626b93d7f758"
+    },
+    {
+      "bytes": 8291,
+      "path": "escalation-research-2026-12-06/source/anc/scripts/reproduce_tables.py",
+      "sha256": "25b5f5491b40e6881b4670b363b8c5718fc70b874ee8f187b68168a59344f384"
+    },
+    {
+      "bytes": 17787,
+      "path": "escalation-research-2026-12-06/source/arxiv.bbl",
+      "sha256": "c3c139fd66516d8ad7ecf5c8dc88ad8b2349c534b80d2eae70a0709bd0c4e083"
+    },
+    {
+      "bytes": 2675,
+      "path": "escalation-research-2026-12-06/source/arxiv.tex",
+      "sha256": "f6009cc42890daf63bccca9fe7df96d7e3f959d6bae98b3287f4827912d830e5"
+    },
+    {
+      "bytes": 30002,
+      "path": "escalation-research-2026-12-06/source/elsarticle-harv.bst",
+      "sha256": "d85a928515628a9526d1d02f076f723a4da25387286a4f656d8943600880a436"
+    },
+    {
+      "bytes": 127361,
+      "path": "escalation-research-2026-12-06/source/figures/onesided-peace-path.png",
+      "sha256": "63a57bd55629aa8f22e66614bbf863fe085cd2346ccfc114d0b689759fe192f7"
+    },
+    {
+      "bytes": 98156,
+      "path": "escalation-research-2026-12-06/source/figures/onesided-rank-matching.png",
+      "sha256": "3cc587b9d4d5eafb8d16f84981c488139b74779cdb27670e0bd9ad35c5c056bf"
+    },
+    {
+      "bytes": 125539,
+      "path": "escalation-research-2026-12-06/source/main-body.tex",
+      "sha256": "5a102988a419de7587abe0e0d404607a20c4f68e6014ada8bf5f960dba99fda4"
+    },
+    {
+      "bytes": 60198,
+      "path": "escalation-research-2026-12-06/source/online-body.tex",
+      "sha256": "baf132aa290d1d304e1ae50a5f7e80c9beabed3e46537a1fc93b952d06fa4bce"
+    },
+    {
+      "bytes": 13223,
+      "path": "escalation-research-2026-12-06/source/references.bib",
+      "sha256": "6c828fcde7dfb6a8438eb63682f5d6359897524364778d567db8de7c3628bafd"
+    }
+  ],
+  "inputs": {
+    "paper_pdf": {
+      "bytes": 813024,
+      "sha256": "0b4cc46349249f48e02ed8745966eeeab38daa976f22fbc60b75e64532a6483b"
+    },
+    "source_zip": {
+      "bytes": 918617,
+      "sha256": "051613139b543aa6e79fb2ddacaddece58ae9fa0acb90b8175c487d29a39e83f"
+    },
+    "validation_json": {
+      "bytes": 1699,
+      "sha256": "9433d03f9e3831ec3ccc1032fab53789ba5faa9c9ebb8f0bea44aaf8986f235e"
+    }
+  },
+  "lean_files": 52,
+  "paper_pdf": {
+    "bytes": 813024,
+    "path": "paper.pdf",
+    "sha256": "0b4cc46349249f48e02ed8745966eeeab38daa976f22fbc60b75e64532a6483b"
+  },
+  "paper_url": "https://arxiv.org/abs/2609.12210",
+  "schema_version": 1,
+  "slug": "escalation",
+  "source_files": 71,
+  "title": "Informational Effects in Conflict Escalation",
+  "version": "2026-12-06"
+}
