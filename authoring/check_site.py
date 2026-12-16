@@ -95,9 +95,12 @@ def check(site):
     # Research packages have a JSON manifest, including the archive and PDF hashes.
     for manifest_path in site.glob('research-packages/*/*/manifest.json'):
         manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
-        for label in ('archive', 'paper_pdf'):
+        for label in ('archive', 'paper_pdf', 'online_pdf'):
+            if label == 'online_pdf' and label not in manifest and not (manifest_path.parent / 'online.pdf').exists():
+                continue
             record = manifest.get(label)
             if not isinstance(record, dict) or 'path' not in record:
+                errors.append(f'{manifest_path.relative_to(site)}: missing {label} record')
                 continue
             try:
                 target = contained(site, manifest_path.parent / record['path'])

@@ -74,7 +74,13 @@ def render(page, catalog, research_catalog=None):
             repository_links += f' · <a href="{public_url(release_url)}">GitHub release</a>'
         if research_release:
             research_action = f'<a class="action primary" href="{local_url(research_release["archive"])}" download>Complete research package (ZIP)</a>'
-            pdf_link = f'<a href="{local_url(research_release["paper_pdf"])}">Paper and appendix (PDF)</a> · '
+            paper_pdf = local_url(research_release['paper_pdf'])
+            if research_release.get('online_pdf'):
+                online_pdf = local_url(research_release['online_pdf'])
+                pdf_link = (f'<a href="{paper_pdf}">Paper (PDF)</a> · '
+                            f'<a href="{online_pdf}">Online appendix (PDF)</a> · ')
+            else:
+                pdf_link = f'<a href="{paper_pdf}">Paper and appendix (PDF)</a> · '
             research_note = '<p>The complete package contains the paper and appendix, manuscript sources, Lean proofs, numerical scripts and figures.</p>'
             research_checksum = f'<p class="small">Research package SHA-256: <code class="checksum">{escape(research_release["sha256"])}</code></p>'
         history = ''

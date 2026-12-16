@@ -12,6 +12,15 @@
           "toolchain": "leanprover/lean4:v4.33.1",
           "uses_mathlib": true,
           "version": "2026-12-05"
+        },
+        {
+          "archive": "lean/escalation/2026-12-16/source.zip",
+          "browse": "lean/escalation/2026-12-16/index.html",
+          "lean_files": 52,
+          "sha256": "22a73681a85ef528d66ff745ea8d3c5c71df61feae28f48a524417037205ed81",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "uses_mathlib": true,
+          "version": "2026-12-16"
         }
       ],
       "repository_url": "https://github.com/ConstantineSorokin/conflict-escalation",

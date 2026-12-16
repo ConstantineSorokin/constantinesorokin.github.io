@@ -1,13 +1,15 @@
 from pathlib import Path
 from html import escape as e
 import json, shutil
-from lean_sources import render as render_lean_sources
+from lean_sources import local_url, render as render_lean_sources
 project=Path(__file__).resolve().parents[1]
 site=project/'site'
 catalog_path=project/'authoring/lean-projects.json'
 lean_catalog=json.loads(catalog_path.read_text()) if catalog_path.exists() else {'projects':[]}
 research_catalog_path=project/'authoring/research-packages.json'
 research_catalog=json.loads(research_catalog_path.read_text()) if research_catalog_path.exists() else {'projects':[]}
+latest_research={p['slug']: max(p['releases'],key=lambda r:r['version'])
+                 for p in research_catalog['projects'] if p.get('releases')}
 lean_slugs={p['slug'] for p in lean_catalog['projects'] if p.get('releases')}
 base='https://constantinesorokin.github.io/'
 nav=[('index.html','Home'),('research.html','Research'),('teaching.html','Teaching'),('lean.html','Sources'),('cv.html','CV')]
@@ -33,9 +35,14 @@ papers=[
  {'id':'escalation','title':'Informational Effects in Conflict Escalation','coauthors':'Eyal Winter','arxiv':'2609.12210','description':'Can better information help resolve a conflict? In a symmetric war of attrition, better private information about each side’s own stakes increases the probability of peaceful resolution.','detail':'We distinguish improvements in information from increases in the stakes of a conflict. Higher stakes encourage persistence and can make both sides worse off. The effect of a one-sided information improvement also depends on whether the starting point is symmetric.'}
 ]
 def paper(p,details=False):
+ release=latest_research.get(p['id'],{})
+ pdf_url=local_url(release['paper_pdf']) if release else f"https://arxiv.org/pdf/{p['arxiv']}"
+ pdf_links=f'<a href="{pdf_url}" aria-label="PDF: {e(p["title"])}">Paper (PDF)</a>'
+ if release.get('online_pdf'):
+  pdf_links+=f'<a href="{local_url(release["online_pdf"])}" aria-label="Online appendix for {e(p["title"])}">Online appendix (PDF)</a>'
  lean_link=f'<a href="lean.html#{e(p["id"], quote=True)}">Sources &amp; Lean proofs</a>' if p['id'] in lean_slugs else ''
  detail=f'<details><summary>More about this paper</summary><p>{e(p["detail"])}</p></details>' if details else ''
- return f'''<article class="paper" id="{p['id']}"><h3><a href="https://arxiv.org/abs/{p['arxiv']}">{e(p['title'])}</a></h3><p class="meta">With {e(p['coauthors'])} · Working paper, 2026</p><p>{e(p['description'])}</p><div class="paper-links"><a href="https://arxiv.org/abs/{p['arxiv']}">arXiv</a><a href="https://arxiv.org/pdf/{p['arxiv']}" aria-label="PDF: {e(p['title'])}">Paper (PDF)</a>{lean_link}</div>{detail}</article>'''
+ return f'''<article class="paper" id="{p['id']}"><h3><a href="https://arxiv.org/abs/{p['arxiv']}">{e(p['title'])}</a></h3><p class="meta">With {e(p['coauthors'])} · Working paper, 2026</p><p>{e(p['description'])}</p><div class="paper-links"><a href="https://arxiv.org/abs/{p['arxiv']}">arXiv</a>{pdf_links}{lean_link}</div>{detail}</article>'''
 publications=[
  ('Optimal Information Disclosure in Classic Auctions','Dirk Bergemann, Tibor Heumann, Stephen Morris and Eyal Winter','American Economic Review: Insights','2022','4(3), 371–388','https://doi.org/10.1257/aeri.20210504'),
  ('Vote-motivated candidates','Alexei Zakharov','Journal of Economic Theory','2018','176, 232–254','https://doi.org/10.1016/j.jet.2018.03.010'),
