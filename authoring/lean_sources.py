@@ -21,8 +21,12 @@ def public_url(value):
 
 def release_label(value):
     try:
-        d = date.fromisoformat(value)
-        return f'{d.day} {d.strftime("%B %Y")}'
+        day, marker, version = value.partition('-v')
+        if marker and not version.isdecimal():
+            return value
+        d = date.fromisoformat(day)
+        suffix = f' · revision {version}' if marker else ''
+        return f'{d.day} {d.strftime("%B %Y")}{suffix}'
     except ValueError:
         return value
 
