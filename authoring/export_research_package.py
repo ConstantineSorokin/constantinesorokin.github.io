@@ -189,7 +189,7 @@ def readme(args, source: dict[str, bytes], supplied_validation: bool, split: boo
         return '\n'.join(lines).encode('utf-8')
     lines = [args.title, f'Research release: {args.release}', f'Paper: {args.paper_url}', '',
              'CONTENTS',
-             'paper.pdf is the combined paper: main text, print appendices, and online appendix.',
+             'paper.pdf contains the paper and all appendices.',
              'source/ contains every member of the supplied arXiv source ZIP, with names and',
              'uncompressed file bytes preserved. Archive timestamps and permissions are normalized.',
              'CHECKSUMS.txt lists SHA-256 checksums relative to this top-level directory.', '',
@@ -208,8 +208,8 @@ def readme(args, source: dict[str, bytes], supplied_validation: bool, split: boo
         lines += ['Identify the TeX driver in source/ and follow its supplied build instructions.']
     lines += ['', 'NUMERICAL REPRODUCTION AND LEAN']
     if 'anc/README.txt' in source:
-        lines += ['See source/anc/README.txt for numerical-script dependencies and commands,',
-                  'figure regeneration, and Lean toolchain/dependency reproduction instructions.']
+        lines += ['See source/anc/README.txt for the numerical checks, dependencies and',
+                  'instructions for building the Lean proofs.']
     else:
         lines += ['Follow the reproduction instructions supplied with the source files.']
     if 'anc/Lean/VALIDATION_REPORT.md' in source:

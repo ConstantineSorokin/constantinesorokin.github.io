@@ -51,10 +51,15 @@ def render(page, catalog, research_catalog=None):
         paper_url = escape(paper_url, quote=True)
         checksum = escape(latest['sha256'])
         source_count = int(latest['lean_files'])
-        build_commands = 'cd Lean\n'
+        directory = project.get('package_lean_directory', 'Lean')
+        build_commands = f'cd {directory}\n'
         if latest.get('uses_mathlib', False):
             build_commands += 'lake exe cache get\n'
         build_commands += 'lake build'
+        instructions = 'From the unpacked archive, run:'
+        if directory != 'Lean':
+            instructions = ('Run these commands from the unpacked research package. '
+                            'For the Lean-only ZIP, use <code>cd Lean</code> on the first line.')
         description = escape(project.get('description', 'Lean proofs and supporting definitions accompanying the paper.'))
         research_project = research_projects.get(project['slug'], {})
         research_releases = {r['version']: r for r in research_project.get('releases', [])}
@@ -87,6 +92,8 @@ def render(page, catalog, research_catalog=None):
                 pdf_link = f'<a href="{paper_pdf}">Paper and appendix (PDF)</a> · '
             research_note = '<p>The complete package contains the paper and appendix, manuscript sources, Lean proofs, numerical scripts and figures.</p>'
             research_checksum = f'<p class="small">Research package SHA-256: <code class="checksum">{escape(research_release["sha256"])}</code></p>'
+            if 'package_description' in project:
+                research_note = f'<p>{escape(project["package_description"])}</p>'
         history = ''
         lean_releases = {r['version']: r for r in releases}
         versions = sorted(set(lean_releases) | set(research_releases), reverse=True)
@@ -109,14 +116,17 @@ def render(page, catalog, research_catalog=None):
             rows += f'<li>{escape(release_label(release_version))}: {" · ".join(links)}</li>'
         if rows:
             history = f'<details><summary>Earlier releases</summary><ul>{rows}</ul></details>'
+        earlier = project.get('earlier_arxiv')
+        reference = (f'<a href="{public_url(earlier)}">Earlier version on arXiv</a>' if earlier
+                     else f'<a href="{paper_url}">Paper on arXiv</a>')
         cards.append(f'''<article class="section narrow" id="{slug}">
 <p class="eyebrow">{heading} · {heading_version}</p>
 <h2>{title}</h2><p>{description}</p>{research_note}
 <p class="meta">Lean snapshot · {version} · {source_count} Lean source files · <code>{toolchain}</code></p>
 <div class="actions">{research_action}<a class="action" href="{archive}" download>Lean project (ZIP)</a><a class="action" href="{browse}">Browse Lean sources</a></div>
-<p class="release-paper-links">{pdf_link}<a href="{paper_url}">Paper on arXiv</a>{repository_links}</p>
+<p class="release-paper-links">{pdf_link}{reference}{repository_links}</p>
 <details class="release-details"><summary>Build instructions and verification scope</summary>
-<p>The archive includes the source files, pinned dependency manifest, licence and attribution, and the project's validation records. From the unpacked archive, run:</p>
+<p>The archive includes the source files, pinned dependency manifest, licence and attribution, and the project's validation records. {instructions}</p>
 <pre><code>{escape(build_commands)}</code></pre>
 <p>Lean's package manager downloads the pinned dependencies on the first run. Follow the included README and keep <code>lake-manifest.json</code> unchanged when reproducing this release.</p>
 <p>The validation report identifies the formalised statements and exclusions. A source export preserves that record; it does not constitute a new proof audit.</p>

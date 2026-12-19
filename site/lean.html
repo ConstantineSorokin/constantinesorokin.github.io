@@ -7,7 +7,21 @@
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap header-inner"><a class="brand" href="index.html">Constantine Sorokin</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="lean.html" aria-current="page">Sources</a><a href="cv.html">CV</a></nav></div></header>
 <main id="main"><div class="wrap"><div class="page-heading"><p class="eyebrow">Lean &amp; reproducibility</p><h1>Research sources</h1>
-<p>Papers, supporting research files and formal proofs. Download a versioned research package or explore its Lean sources.</p></div><article class="section narrow" id="escalation">
+<p>Papers, supporting research files and formal proofs. Download a versioned research package or explore its Lean sources.</p></div><article class="section narrow" id="crime">
+<p class="eyebrow">Research package · 19 December 2026</p>
+<h2>Strategic Fairness in Criminal Networks</h2><p>Lean 4 proofs of the main results on recruitment, fair division and deterrence.</p><p>The complete package includes the paper and appendices, LaTeX source, Lean proofs and Python scripts. The scripts reproduce the numerical examples and the comparisons across 979 networks.</p>
+<p class="meta">Lean snapshot · 19 December 2026 · 15 Lean source files · <code>leanprover/lean4:v4.33.1</code></p>
+<div class="actions"><a class="action primary" href="research-packages/crime/2026-12-19/research.zip" download>Complete research package (ZIP)</a><a class="action" href="lean/crime/2026-12-19/source.zip" download>Lean project (ZIP)</a><a class="action" href="lean/crime/2026-12-19/index.html">Browse Lean sources</a></div>
+<p class="release-paper-links"><a href="research-packages/crime/2026-12-19/paper.pdf">Paper and appendix (PDF)</a> · <a href="https://arxiv.org/abs/2608.13327v5">Earlier version on arXiv</a></p>
+<details class="release-details"><summary>Build instructions and verification scope</summary>
+<p>The archive includes the source files, pinned dependency manifest, licence and attribution, and the project's validation records. Run these commands from the unpacked research package. For the Lean-only ZIP, use <code>cd Lean</code> on the first line.</p>
+<pre><code>cd source/anc/Lean
+lake exe cache get
+lake build</code></pre>
+<p>Lean's package manager downloads the pinned dependencies on the first run. Follow the included README and keep <code>lake-manifest.json</code> unchanged when reproducing this release.</p>
+<p>The validation report identifies the formalised statements and exclusions. A source export preserves that record; it does not constitute a new proof audit.</p>
+<p class="small">Lean ZIP SHA-256: <code class="checksum">4171ed851a84b77d3371c8357aac5d247e2e7659476ce08807ff4d61d7fc960a</code></p><p class="small">Research package SHA-256: <code class="checksum">dd580802846d1f23832bde8e8b50d4dcd365f49609e38b82db4e6153cece53dd</code></p>
+</details></article><article class="section narrow" id="escalation">
 <p class="eyebrow">Research package · 16 December 2026 · revision 3</p>
 <h2>Informational Effects in Conflict Escalation</h2><p>Lean proofs and supporting definitions accompanying the paper.</p><p>The complete package contains the paper and appendix, manuscript sources, Lean proofs, numerical scripts and figures.</p>
 <p class="meta">Lean snapshot · 16 December 2026 · 52 Lean source files · <code>leanprover/lean4:v4.33.1</code></p>

@@ -31,18 +31,23 @@ def page(path,title,description,body):
  (site/path).write_text(html)
 papers=[
  {'id':'contests','title':'Suppression and Empowerment in Contests','coauthors':'Alexander Matros','arxiv':'2605.26639','description':'How does a leader’s effort change a challenger’s ability to compete? We distinguish suppressive and empowering contests and show why uncertainty and information disclosure can have opposite effects in the two settings.','detail':'A tractable contest model gives closed-form mixed equilibria and an affine Bayesian equilibrium under independent, identically distributed private information. The sign of strategic feedback determines whether an effort-maximising designer prefers to withhold or disclose information.'},
- {'id':'crime','title':'Breaking the Chain: Division Norms and Criminal Deterrence','coauthors':'Alexander Nesterov and Alexei Savvateev','arxiv':'2608.13327','description':'How should enforcement target an organisation when its membership can change? We study how rules for sharing proceeds determine the resources needed to deter every possible coalition.','detail':'When no incumbent loses rent as a coalition expands, the minimum deterrence budget equals the cost of a shortest dismantling path. Removing a high-rent member can reduce the rents of those who remain. The analysis connects coalition formation, division norms and the Shapley value.'},
+ {'id':'crime','title':'Strategic Fairness in Criminal Networks','coauthors':'Alexander Nesterov and Alexei Savvateev','arxiv':'2608.13327','description':'Why would a criminal organisation pay fairly if no member values fairness? The links that make a key player productive also raise her earnings. If an associate is cheaper to deter, sharing proceeds can protect her and make the whole network harder to stop.','detail':'Compensating members for expected sanctions gives them a reason to exaggerate their losses. We study obviously strategy-proof recruitment procedures, in which each member can decide without predicting the others’ replies. In a linear-quadratic network, offering each member her Shapley share maximises the cost of total deterrence. Every order of targets then costs the authority the same.'},
  {'id':'escalation','title':'Informational Effects in Conflict Escalation','coauthors':'Eyal Winter','arxiv':'2609.12210','description':'Can better information help resolve a conflict? In a symmetric war of attrition, better private information about each side’s own stakes increases the probability of peaceful resolution.','detail':'We distinguish improvements in information from increases in the stakes of a conflict. Higher stakes encourage persistence and can make both sides worse off. The effect of a one-sided information improvement also depends on whether the starting point is symmetric.'}
 ]
 def paper(p,details=False):
  release=latest_research.get(p['id'],{})
  pdf_url=local_url(release['paper_pdf']) if release else f"https://arxiv.org/pdf/{p['arxiv']}"
+ earlier=next((x.get('earlier_arxiv') for x in lean_catalog['projects'] if x['slug']==p['id']),None)
+ arxiv_url=e(earlier,quote=True) if earlier else f"https://arxiv.org/abs/{p['arxiv']}"
+ title_url=pdf_url if earlier else arxiv_url
+ arxiv_link=f'<a href="{arxiv_url}">{"Earlier version on arXiv" if earlier else "arXiv"}</a>'
  pdf_links=f'<a href="{pdf_url}" aria-label="PDF: {e(p["title"])}">Paper (PDF)</a>'
  if release.get('online_pdf'):
   pdf_links+=f'<a href="{local_url(release["online_pdf"])}" aria-label="Online appendix for {e(p["title"])}">Online appendix (PDF)</a>'
  lean_link=f'<a href="lean.html#{e(p["id"], quote=True)}">Sources &amp; Lean proofs</a>' if p['id'] in lean_slugs else ''
+ paper_links=pdf_links+lean_link+arxiv_link if earlier else arxiv_link+pdf_links+lean_link
  detail=f'<details><summary>More about this paper</summary><p>{e(p["detail"])}</p></details>' if details else ''
- return f'''<article class="paper" id="{p['id']}"><h3><a href="https://arxiv.org/abs/{p['arxiv']}">{e(p['title'])}</a></h3><p class="meta">With {e(p['coauthors'])} · Working paper, 2026</p><p>{e(p['description'])}</p><div class="paper-links"><a href="https://arxiv.org/abs/{p['arxiv']}">arXiv</a>{pdf_links}{lean_link}</div>{detail}</article>'''
+ return f'''<article class="paper" id="{p['id']}"><h3><a href="{title_url}">{e(p['title'])}</a></h3><p class="meta">With {e(p['coauthors'])} · Working paper, 2026</p><p>{e(p['description'])}</p><div class="paper-links">{paper_links}</div>{detail}</article>'''
 publications=[
  ('Optimal Information Disclosure in Classic Auctions','Dirk Bergemann, Tibor Heumann, Stephen Morris and Eyal Winter','American Economic Review: Insights','2022','4(3), 371–388','https://doi.org/10.1257/aeri.20210504'),
  ('Vote-motivated candidates','Alexei Zakharov','Journal of Economic Theory','2018','176, 232–254','https://doi.org/10.1016/j.jet.2018.03.010'),

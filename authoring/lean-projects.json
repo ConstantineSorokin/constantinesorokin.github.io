@@ -1,6 +1,26 @@
 {
   "projects": [
     {
+      "description": "Lean 4 proofs of the main results on recruitment, fair division and deterrence.",
+      "earlier_arxiv": "https://arxiv.org/abs/2608.13327v5",
+      "package_description": "The complete package includes the paper and appendices, LaTeX source, Lean proofs and Python scripts. The scripts reproduce the numerical examples and the comparisons across 979 networks.",
+      "package_lean_directory": "source/anc/Lean",
+      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-19/paper.pdf",
+      "releases": [
+        {
+          "archive": "lean/crime/2026-12-19/source.zip",
+          "browse": "lean/crime/2026-12-19/index.html",
+          "lean_files": 15,
+          "sha256": "4171ed851a84b77d3371c8357aac5d247e2e7659476ce08807ff4d61d7fc960a",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "uses_mathlib": true,
+          "version": "2026-12-19"
+        }
+      ],
+      "slug": "crime",
+      "title": "Strategic Fairness in Criminal Networks"
+    },
+    {
       "paper_url": "https://arxiv.org/abs/2609.12210",
       "releases": [
         {

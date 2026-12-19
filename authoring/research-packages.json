@@ -1,6 +1,21 @@
 {
   "projects": [
     {
+      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-19/paper.pdf",
+      "releases": [
+        {
+          "archive": "research-packages/crime/2026-12-19/research.zip",
+          "lean_files": 15,
+          "paper_pdf": "research-packages/crime/2026-12-19/paper.pdf",
+          "sha256": "dd580802846d1f23832bde8e8b50d4dcd365f49609e38b82db4e6153cece53dd",
+          "source_files": 25,
+          "version": "2026-12-19"
+        }
+      ],
+      "slug": "crime",
+      "title": "Strategic Fairness in Criminal Networks"
+    },
+    {
       "paper_url": "https://arxiv.org/abs/2609.12210",
       "releases": [
         {
