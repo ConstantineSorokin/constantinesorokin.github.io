@@ -5,7 +5,7 @@
       "earlier_arxiv": "https://arxiv.org/abs/2608.13327v5",
       "package_description": "The complete package includes the paper and appendices, LaTeX source, Lean proofs and Python scripts. The scripts reproduce the numerical examples and the comparisons across 979 networks.",
       "package_lean_directory": "source/anc/Lean",
-      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-19/paper.pdf",
+      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-20/paper.pdf",
       "releases": [
         {
           "archive": "lean/crime/2026-12-19/source.zip",
@@ -15,6 +15,15 @@
           "toolchain": "leanprover/lean4:v4.33.1",
           "uses_mathlib": true,
           "version": "2026-12-19"
+        },
+        {
+          "archive": "lean/crime/2026-12-20/source.zip",
+          "browse": "lean/crime/2026-12-20/index.html",
+          "lean_files": 15,
+          "sha256": "3c83fb8d7fc8f9ef4f2ba4f434064b50e0ed86c494c0174b9a1e960110fef55c",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "uses_mathlib": true,
+          "version": "2026-12-20"
         }
       ],
       "slug": "crime",

@@ -1,0 +1,182 @@
+{
+  "archive": {
+    "bytes": 698542,
+    "path": "research.zip",
+    "sha256": "3fa416a9c333bd54d168c14bdf82bcd246e277989f6f1aa96e6ec4af6a012310"
+  },
+  "archive_root": "crime-research-2026-12-20",
+  "directories": [],
+  "files": [
+    {
+      "bytes": 2851,
+      "path": "crime-research-2026-12-20/CHECKSUMS.txt",
+      "sha256": "50d954abbd897e238d5c1a9dda5949d77e4a6e267f96fb3b8da1a556d203c30c"
+    },
+    {
+      "bytes": 1676,
+      "path": "crime-research-2026-12-20/README.txt",
+      "sha256": "e6428063fcd64f12975b47a93fef460e793a620789d71defd6aed796f658ec61"
+    },
+    {
+      "bytes": 800,
+      "path": "crime-research-2026-12-20/RELEASE-VALIDATION.json",
+      "sha256": "6f2eb5d67b2981ce295e8125786f6c3d48931ec44bf7e3f71cd8d4717a573901"
+    },
+    {
+      "bytes": 481155,
+      "path": "crime-research-2026-12-20/paper.pdf",
+      "sha256": "01d2b3c2686f43705f92531b350e402459e04ce84c5abf401fbc0bb088107008"
+    },
+    {
+      "bytes": 2034,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence.lean",
+      "sha256": "e9c413c62966226e52f58b811fe16f7c17f8c103d315451fd23d36d9340ce8c7"
+    },
+    {
+      "bytes": 55366,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Connected.lean",
+      "sha256": "a8dd35fe21047eefe2e706148fb40d2233be88ba64b4002f4ef9df5b947a105d"
+    },
+    {
+      "bytes": 42842,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/CostSharing.lean",
+      "sha256": "632077bfc1a148ea302cbee273175e46150ec348387e8869aa1cb2c98abb6d56"
+    },
+    {
+      "bytes": 21258,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Defs.lean",
+      "sha256": "a93756c0695c0f48445ad88c1ee8a8a6e203b98244924527e38ba75e4ca40d49"
+    },
+    {
+      "bytes": 4333,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Defs/Examples.lean",
+      "sha256": "ab9448dd2c6cf6af0cbe9f3afa29e9e0744cfe80e3c05e1aba46792af108d8c1"
+    },
+    {
+      "bytes": 21753,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Defs/Recruitment.lean",
+      "sha256": "81aef35cb12237f60b681af73bb8da5edc7959899e443a1d5c5bd17cb2d93d97"
+    },
+    {
+      "bytes": 162177,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/ExamplesV28.lean",
+      "sha256": "483b8d999c71e873538329384b206da869fe5b12d04f5716699d0162ab179f1a"
+    },
+    {
+      "bytes": 16077,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Foundation.lean",
+      "sha256": "3d11d35019f82142dda38c478ac2349bb540c9b0d6b18ce1ab9dc31223d72576"
+    },
+    {
+      "bytes": 44391,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/NetworkExtras.lean",
+      "sha256": "68edd3c1d451859915cd0c6c2b9e598343dcac8fd0ad27d1d584ca9503c0bf9d"
+    },
+    {
+      "bytes": 87551,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Networks.lean",
+      "sha256": "71063909271fa926c1bc23a390c0506f3516abe4ad9d209dd19c29a78f4dec74"
+    },
+    {
+      "bytes": 27341,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/PaperInterface.lean",
+      "sha256": "eff384f898c4ed58dcfb246c96b598a12f4006a8150503110184b74ddd0d005f"
+    },
+    {
+      "bytes": 6550,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/ProofInterface.lean",
+      "sha256": "c624eedf71722228d79cae16a1bf35fa14e9aa830a072428758febf7014bef16"
+    },
+    {
+      "bytes": 100048,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Recruitment.lean",
+      "sha256": "501eb7012bf240a1564d86ba418eaf41cbe61c7a5d15e0c16bf280240a616d66"
+    },
+    {
+      "bytes": 66364,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Shapley.lean",
+      "sha256": "116a9077e7f6de582f3fce7e50194581e99bc7b10e0f8a541749f966634c4255"
+    },
+    {
+      "bytes": 61730,
+      "path": "crime-research-2026-12-20/source/anc/Lean/Deterrence/Technologies.lean",
+      "sha256": "7d768294d3ee92a8de095636c3bda2288ce9e6bce0524cc22d2ff25a3bdd7c5e"
+    },
+    {
+      "bytes": 11357,
+      "path": "crime-research-2026-12-20/source/anc/Lean/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 12402,
+      "path": "crime-research-2026-12-20/source/anc/Lean/VALIDATION_REPORT.md",
+      "sha256": "09588fdad7be64d14acc0e08f3ea32f285b2c6a134089598184c4ccc7216517a"
+    },
+    {
+      "bytes": 3144,
+      "path": "crime-research-2026-12-20/source/anc/Lean/lake-manifest.json",
+      "sha256": "59cf0e71ce19324e969635e61f727159864cf353e06dee908d36049ca1890536"
+    },
+    {
+      "bytes": 329,
+      "path": "crime-research-2026-12-20/source/anc/Lean/lakefile.toml",
+      "sha256": "e4beeed3ea85a2f63c3ddec7074cd6adeb5d715bfb28cdbe2a459da56b6e8275"
+    },
+    {
+      "bytes": 25,
+      "path": "crime-research-2026-12-20/source/anc/Lean/lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "bytes": 1666,
+      "path": "crime-research-2026-12-20/source/anc/README.txt",
+      "sha256": "baba66cd534d56cfd64c9597ee1e882171c21eef6071c73024e14a3fd192de2b"
+    },
+    {
+      "bytes": 43212,
+      "path": "crime-research-2026-12-20/source/anc/scripts/checks/v28_checks.py",
+      "sha256": "34ada5ebb44dee8cdbb78259f10ea99f56240363086c7c7ea947911692bb5132"
+    },
+    {
+      "bytes": 6206,
+      "path": "crime-research-2026-12-20/source/anc/scripts/checks/v28_networks.py",
+      "sha256": "41d4d3ecf7940e74f5e12bedb91c09bfc4b2a4107187fe32294308ac9106a047"
+    },
+    {
+      "bytes": 1125,
+      "path": "crime-research-2026-12-20/source/anc/scripts/run_checks.py",
+      "sha256": "7decbd54a77ffeb1acaed422ee07de0305c7fdc5a8951f30864616df4cb1ae4b"
+    },
+    {
+      "bytes": 92562,
+      "path": "crime-research-2026-12-20/source/arxiv.tex",
+      "sha256": "f14e5c93e2a83d5e15d9a77d2e3bccf60f88d1b988f9e7489afae50050bf941e"
+    }
+  ],
+  "inputs": {
+    "paper_pdf": {
+      "bytes": 481155,
+      "sha256": "01d2b3c2686f43705f92531b350e402459e04ce84c5abf401fbc0bb088107008"
+    },
+    "source_zip": {
+      "bytes": 224348,
+      "sha256": "436a6fb1b60ed6356e7ca2621cf17e42503d3d592070fe52a75b5fa477f19c45"
+    },
+    "validation_json": {
+      "bytes": 800,
+      "sha256": "6f2eb5d67b2981ce295e8125786f6c3d48931ec44bf7e3f71cd8d4717a573901"
+    }
+  },
+  "lean_files": 15,
+  "paper_pdf": {
+    "bytes": 481155,
+    "path": "paper.pdf",
+    "sha256": "01d2b3c2686f43705f92531b350e402459e04ce84c5abf401fbc0bb088107008"
+  },
+  "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-20/paper.pdf",
+  "schema_version": 1,
+  "slug": "crime",
+  "source_files": 25,
+  "title": "Strategic Fairness in Criminal Networks",
+  "version": "2026-12-20"
+}

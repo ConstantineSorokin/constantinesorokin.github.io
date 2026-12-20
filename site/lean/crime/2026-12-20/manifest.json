@@ -1,0 +1,123 @@
+{
+  "archive": {
+    "bytes": 176261,
+    "path": "source.zip",
+    "sha256": "3c83fb8d7fc8f9ef4f2ba4f434064b50e0ed86c494c0174b9a1e960110fef55c"
+  },
+  "files": [
+    {
+      "bytes": 2034,
+      "path": "Lean/Deterrence.lean",
+      "sha256": "e9c413c62966226e52f58b811fe16f7c17f8c103d315451fd23d36d9340ce8c7"
+    },
+    {
+      "bytes": 55366,
+      "path": "Lean/Deterrence/Connected.lean",
+      "sha256": "a8dd35fe21047eefe2e706148fb40d2233be88ba64b4002f4ef9df5b947a105d"
+    },
+    {
+      "bytes": 42842,
+      "path": "Lean/Deterrence/CostSharing.lean",
+      "sha256": "632077bfc1a148ea302cbee273175e46150ec348387e8869aa1cb2c98abb6d56"
+    },
+    {
+      "bytes": 21258,
+      "path": "Lean/Deterrence/Defs.lean",
+      "sha256": "a93756c0695c0f48445ad88c1ee8a8a6e203b98244924527e38ba75e4ca40d49"
+    },
+    {
+      "bytes": 4333,
+      "path": "Lean/Deterrence/Defs/Examples.lean",
+      "sha256": "ab9448dd2c6cf6af0cbe9f3afa29e9e0744cfe80e3c05e1aba46792af108d8c1"
+    },
+    {
+      "bytes": 21753,
+      "path": "Lean/Deterrence/Defs/Recruitment.lean",
+      "sha256": "81aef35cb12237f60b681af73bb8da5edc7959899e443a1d5c5bd17cb2d93d97"
+    },
+    {
+      "bytes": 162177,
+      "path": "Lean/Deterrence/ExamplesV28.lean",
+      "sha256": "483b8d999c71e873538329384b206da869fe5b12d04f5716699d0162ab179f1a"
+    },
+    {
+      "bytes": 16077,
+      "path": "Lean/Deterrence/Foundation.lean",
+      "sha256": "3d11d35019f82142dda38c478ac2349bb540c9b0d6b18ce1ab9dc31223d72576"
+    },
+    {
+      "bytes": 44391,
+      "path": "Lean/Deterrence/NetworkExtras.lean",
+      "sha256": "68edd3c1d451859915cd0c6c2b9e598343dcac8fd0ad27d1d584ca9503c0bf9d"
+    },
+    {
+      "bytes": 87551,
+      "path": "Lean/Deterrence/Networks.lean",
+      "sha256": "71063909271fa926c1bc23a390c0506f3516abe4ad9d209dd19c29a78f4dec74"
+    },
+    {
+      "bytes": 27341,
+      "path": "Lean/Deterrence/PaperInterface.lean",
+      "sha256": "eff384f898c4ed58dcfb246c96b598a12f4006a8150503110184b74ddd0d005f"
+    },
+    {
+      "bytes": 6550,
+      "path": "Lean/Deterrence/ProofInterface.lean",
+      "sha256": "c624eedf71722228d79cae16a1bf35fa14e9aa830a072428758febf7014bef16"
+    },
+    {
+      "bytes": 100048,
+      "path": "Lean/Deterrence/Recruitment.lean",
+      "sha256": "501eb7012bf240a1564d86ba418eaf41cbe61c7a5d15e0c16bf280240a616d66"
+    },
+    {
+      "bytes": 66364,
+      "path": "Lean/Deterrence/Shapley.lean",
+      "sha256": "116a9077e7f6de582f3fce7e50194581e99bc7b10e0f8a541749f966634c4255"
+    },
+    {
+      "bytes": 61730,
+      "path": "Lean/Deterrence/Technologies.lean",
+      "sha256": "7d768294d3ee92a8de095636c3bda2288ce9e6bce0524cc22d2ff25a3bdd7c5e"
+    },
+    {
+      "bytes": 11357,
+      "path": "Lean/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "bytes": 12402,
+      "path": "Lean/VALIDATION_REPORT.md",
+      "sha256": "09588fdad7be64d14acc0e08f3ea32f285b2c6a134089598184c4ccc7216517a"
+    },
+    {
+      "bytes": 3144,
+      "path": "Lean/lake-manifest.json",
+      "sha256": "59cf0e71ce19324e969635e61f727159864cf353e06dee908d36049ca1890536"
+    },
+    {
+      "bytes": 329,
+      "path": "Lean/lakefile.toml",
+      "sha256": "e4beeed3ea85a2f63c3ddec7074cd6adeb5d715bfb28cdbe2a459da56b6e8275"
+    },
+    {
+      "bytes": 25,
+      "path": "Lean/lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "bytes": 1050,
+      "path": "README.txt",
+      "sha256": "9794ab29878a791fa558ba9190f61d50898152cff649519826bc14fffd48aab6"
+    }
+  ],
+  "lean_files": 15,
+  "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-20/paper.pdf",
+  "schema_version": 1,
+  "slug": "crime",
+  "source_files": 21,
+  "title": "Strategic Fairness in Criminal Networks",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "uses_mathlib": true,
+  "version": "2026-12-20"
+}

@@ -1,7 +1,7 @@
 {
   "projects": [
     {
-      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-19/paper.pdf",
+      "paper_url": "https://constantinesorokin.github.io/research-packages/crime/2026-12-20/paper.pdf",
       "releases": [
         {
           "archive": "research-packages/crime/2026-12-19/research.zip",
@@ -10,6 +10,14 @@
           "sha256": "dd580802846d1f23832bde8e8b50d4dcd365f49609e38b82db4e6153cece53dd",
           "source_files": 25,
           "version": "2026-12-19"
+        },
+        {
+          "archive": "research-packages/crime/2026-12-20/research.zip",
+          "lean_files": 15,
+          "paper_pdf": "research-packages/crime/2026-12-20/paper.pdf",
+          "sha256": "3fa416a9c333bd54d168c14bdf82bcd246e277989f6f1aa96e6ec4af6a012310",
+          "source_files": 25,
+          "version": "2026-12-20"
         }
       ],
       "slug": "crime",
