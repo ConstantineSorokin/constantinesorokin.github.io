@@ -69,6 +69,15 @@
           "sha256": "f9ec8ed9705bd6dc60951cc156ab07daa4a22e7fdd05bbdae1c53513646a96d8",
           "source_files": 69,
           "version": "2026-12-16-v3"
+        },
+        {
+          "archive": "research-packages/escalation/2026-12-21/research.zip",
+          "lean_files": 52,
+          "online_pdf": "research-packages/escalation/2026-12-21/online.pdf",
+          "paper_pdf": "research-packages/escalation/2026-12-21/main.pdf",
+          "sha256": "722e6a31c7775e20ee9df29f226280a57751cca2210cecdad6f9ecaa5f7ef6b6",
+          "source_files": 69,
+          "version": "2026-12-21"
         }
       ],
       "slug": "escalation",
